@@ -62,3 +62,4 @@ This project scrapes book data from an online catalogue and analyses how prices 
 4. Open `books_pages1_5_clean.csv` in Excel (or `books_100_analysis.xlsx`) to reproduce the PivotTables and charts or create your own analysis.
 
 
+
